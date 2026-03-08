@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "1771864042457",
+      "title": "Trailblazer — Cognizant",
+      "date": "2024-08",
+      "short": "Recognized for outstanding automation contributions",
+      "description": "won an award in the first year for creating a cutting-edge project-related automation tool for problem-solving. Energy Statement Validation is the name of the tool that is used to validate database data using a production-generated energy statement (PDF) that includes advanced-level validation and the results formatted in a Word document. Our project received praise from the clients and was able to claim two months of additional billing by using this solution to minimize manual task by 90%.",
+      "media": {
+        "image": "images/award.jpeg",
+        "video": "videos/award video.mp4"
+      }
+    },
+    {
+      "id": "sdet-cognizant-2023",
+      "title": "SDET — Cognizant",
+      "date": "2023-08",
+      "short": "Delivery of automation frameworks and defect resolution",
+      "description": "Joined Cognizant as Software Development Engineer in Test (SDET) in August 2023. Designed and implemented robust automation frameworks using Java, Selenium, and UFT. Reduced test execution time by 90% through intelligent automation strategies. Delivered critical defect fixes and contributed to product quality improvements across multiple projects.",
+      "media": {}
+    },
+    {
+      "id": "education-klu-2023",
+      "title": "B.Tech Computer Science — KL University",
+      "date": "2023-06",
+      "short": "CGPA: 8.8 | Major in Software Development",
+      "description": "Bachelor of Technology in Computer Science from KL University with a strong CGPA of 8.8. Specialized in software development and automation. Completed major projects including News-Today and Health & Well-being Systems that demonstrated expertise in full-stack development and system design.",
+      "media": {}
+    }
+  ]
+}

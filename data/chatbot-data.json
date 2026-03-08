@@ -1,0 +1,89 @@
+{
+  "name": "Sai Manikanta Relangi",
+  "role": "Software Developer - SDET",
+  "faqs": [
+    {
+      "id": 1,
+      "question": "Who are you and what do you do?",
+      "answer": "Hi! I'm Sai Manikanta Relangi, a Software Developer specializing in SDET (Software Development Engineer in Test). I build robust test automation frameworks, design API testing solutions, and help teams deliver quality software faster. With 2.5+ years of experience at Cognizant, I've automated 100+ test cases and improved testing efficiency significantly."
+    },
+    {
+      "id": 2,
+      "question": "What is your professional experience?",
+      "answer": "I have 2.5+ years of professional experience at Cognizant Technology Solutions working as an SDET. My focus areas include:\n• Test Automation Framework development using Selenium WebDriver\n• REST API testing and validation\n• UI test automation for critical business workflows\n• CI/CD pipeline integration\n• Test strategy design and implementation\n\nI'm experienced with Java, Selenium, UFT, Cypress, and various testing methodologies."
+    },
+    {
+      "id": 3,
+      "question": "What are your core technical skills?",
+      "answer": "My technical skill set includes:\n\nTest Automation:\n- Selenium WebDriver, UFT (Unified Functional Testing), Cypress, TestNG\n\nProgramming:\n- Java, JavaScript, Python, SQL\n\nTools & Platforms:\n- Jenkins, GitHub, JIRA, Git, Cucumber, Docker\n\nExpertise Areas:\n- UI Test Automation, API Testing, Test Framework Design, CI/CD Pipelines"
+    },
+    {
+      "id": 4,
+      "question": "Tell me about your test automation work",
+      "answer": "I've built scalable test automation frameworks that:\n\n1. Test Automation Framework Development:\n- Created Selenium-based framework with 100+ test cases\n- Designed reusable utilities and base classes\n- Implemented data-driven testing approach\n- Reduced manual testing effort significantly\n\n2. API Testing:\n- Built REST API testing suite with comprehensive validation\n- Integrated with CI/CD pipelines for automated execution\n- Designed test scenarios covering happy paths and edge cases\n\n3. UI Automation:\n- Automated critical business workflows\n- Implemented systematic test coverage\n- Ensured consistent quality across releases"
+    },
+    {
+      "id": 5,
+      "question": "What's your education background?",
+      "answer": "I hold a Bachelor of Technology (B.Tech) in Computer Science from KL University with a CGPA of 8.8, which reflects my strong foundation in computer science fundamentals and programming concepts. This solid academic background complements my practical industry experience."
+    },
+    {
+      "id": 6,
+      "question": "Have you received any awards or recognition?",
+      "answer": "Yes! I was awarded the Trailblazer Award in August 2024 at Cognizant for pioneering automation initiatives and driving innovation in our testing processes. This recognition reflects my commitment to excellence and my contributions to advancing test automation practices within the organization."
+    },
+    {
+      "id": 7,
+      "question": "What programming languages do you know?",
+      "answer": "I'm proficient in:\n• Java - Primary language for test automation frameworks\n• JavaScript - For modern test automation with Cypress\n• Python - For automation scripts and utilities\n• SQL - For database testing and data validation\n\nJava is my strongest language, which I use extensively in building enterprise-grade automation frameworks."
+    },
+    {
+      "id": 8,
+      "question": "What testing tools are you experienced with?",
+      "answer": "I have hands-on experience with:\n\nAutomation Tools:\n- Selenium WebDriver (Web automation)\n- UFT/Unified Functional Testing (Enterprise testing)\n- Cypress (Modern web testing)\n- TestNG (Test framework)\n\nDevOps & CI/CD:\n- Jenkins (Automation execution)\n- GitHub (Version control & collaboration)\n- Docker (Containerization)\n- Git (Source code management)\n\nOther Tools:\n- JIRA (Project tracking)\n- Cucumber (BDD framework)"
+    },
+    {
+      "id": 9,
+      "question": "What's your approach to test automation?",
+      "answer": "My test automation philosophy:\n\n1. Framework Design:\n- Build scalable, maintainable frameworks\n- Implement page object model for UI testing\n- Create reusable utilities and helpers\n\n2. Code Quality:\n- Write clean, well-documented code\n- Follow design patterns\n- Ensure framework extensibility\n\n3. Best Practices:\n- Implement data-driven testing\n- Separate test logic from test data\n- Use meaningful assertions and reporting\n- Integrate with CI/CD pipelines\n\n4. Continuous Improvement:\n- Monitor test execution metrics\n- Identify flaky tests and stabilize them\n- Optimize test execution time\n- Document lessons learned"
+    },
+    {
+      "id": 10,
+      "question": "How can I contact you?",
+      "answer": "You can reach me through:\n\n📧 Email: manikantarelangi31418@gmail.com\n📱 Phone: +91 9110323256\n\n🔗 LinkedIn: linkedin.com/in/saimanikanta-relangi/\n💻 GitHub: github.com/saiman31418\n\nFeel free to contact me for collaboration opportunities, project discussions, or any questions about my work!"
+    },
+    {
+      "id": 11,
+      "question": "What kind of projects are you interested in?",
+      "answer": "I'm interested in projects involving:\n- Test automation framework development and maintenance\n- Building API testing solutions\n- Implementing CI/CD pipelines with test automation\n- Quality assurance and testing strategy\n- Mentoring teams in automation best practices\n- Enterprise automation for web and desktop applications\n\nI'm open to challenging opportunities where I can contribute my expertise in test automation and quality engineering."
+    },
+    {
+      "id": 12,
+      "question": "What makes you different?",
+      "answer": "What sets me apart:\n\n1. Strong Foundation:\n- 2.5+ years of dedicated SDET experience\n- Built 100+ automated test cases\n- Proven ability to design scalable frameworks\n\n2. Technical Excellence:\n- Proficient in multiple testing tools and languages\n- Deep understanding of CI/CD integration\n- Strong problem-solving skills\n\n3. Recognition:\n- Trailblazer Award winner for automation initiatives\n- Strong academic background (8.8 CGPA)\n- Commitment to continuous learning\n\n4. Practical Mindset:\n- Focus on real-world solutions\n- Results-driven approach\n- Strong attention to quality and detail"
+    },
+    {
+      "id": 13,
+      "question": "Can you work on both UI and API testing?",
+      "answer": "Absolutely! I have extensive experience with both:\n\nUI Testing:\n- Web application automation using Selenium WebDriver and Cypress\n- Desktop application testing using UFT\n- Complex user interactions and workflows\n- Cross-browser compatibility testing\n\nAPI Testing:\n- REST API testing and validation\n- Request/response verification\n- Integration testing\n- Data validation against backend\n\nI design frameworks that seamlessly handle both UI and API testing, ensuring comprehensive quality coverage."
+    },
+    {
+      "id": 14,
+      "question": "What's your experience with CI/CD?",
+      "answer": "I have solid experience integrating test automation with CI/CD pipelines:\n\nCI/CD Integration:\n- Jenkins pipeline integration for automated test execution\n- GitHub integration for version control and automation\n- Automated test triggers on code commits\n- Build success/failure reporting\n\nPractices:\n- Setting up automated test execution in pipelines\n- Configuring test report generation\n- Managing test artifacts and logs\n- Implementing parallel test execution\n\nThis ensures quality gates are maintained throughout the development lifecycle."
+    },
+    {
+      "id": 15,
+      "question": "What's your learning approach?",
+      "answer": "I believe in continuous learning and staying updated:\n\n• Stay informed about latest testing tools and methodologies\n• Explore new technologies relevant to test automation\n• Implement industry best practices\n• Share knowledge through documentation\n• Learn from project challenges and successes\n• Contribute to improving team practices\n\nI'm committed to growing my skills and adapting to evolving industry standards. This mindset helps me deliver better solutions and stay ahead in the quality assurance field."
+    }
+  ],
+  "suggestedQuestions": [
+    "Who are you and what do you do?",
+    "What is your professional experience?",
+    "What are your core technical skills?",
+    "Tell me about your test automation work",
+    "What's your education background?",
+    "How can I contact you?"
+  ]
+}
